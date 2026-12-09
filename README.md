@@ -128,7 +128,7 @@ Why join: End-to-end AI engineering curriculum covering LLMs, RAG, fine-tuning, 
 Why join: Fast-paced, visual courses on system design and AI engineering.
 
 ### 28. **[Taskade — 30% OFF with code `CYBER`](https://www.taskade.com/pricing)**
-Why join: Taskade Genesis turns one prompt into a hosted app. Taskade EVE runs agents and automations in one workspace. Code **CYBER** is 30% off the first invoice on a yearly plan for new subscribers. Pro is $10/mo billed yearly ($120) before the code. Ends December 31, 2026, 11:59 PM Pacific. Type CYBER on the payment page at checkout.
+Why join: Taskade Genesis turns one prompt into a hosted app. Taskade EVE runs agents and automations in one workspace. Code **CYBER** is 30% off the first year of a yearly plan for new subscribers. Pro is $10/mo billed yearly ($120) before the code. Ends December 31, 2026, 11:59 PM Pacific. Type CYBER on the payment page at checkout.
 
 
 ---
